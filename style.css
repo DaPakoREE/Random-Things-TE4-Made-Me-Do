@@ -1,0 +1,17 @@
+body {
+    background-color: blanchedalmond;
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    font-size: 50px;
+    
+    margin: 0;
+    padding: 0;
+    padding-top: 50vh;
+    height:fit-content;
+}
