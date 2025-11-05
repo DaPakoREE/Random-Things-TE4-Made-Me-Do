@@ -1,0 +1,20 @@
+C:\Users\oliver.skoldberg\source\repos\test app\bin\Debug\net9.0-windows\test app.exe
+C:\Users\oliver.skoldberg\source\repos\test app\bin\Debug\net9.0-windows\test app.deps.json
+C:\Users\oliver.skoldberg\source\repos\test app\bin\Debug\net9.0-windows\test app.runtimeconfig.json
+C:\Users\oliver.skoldberg\source\repos\test app\bin\Debug\net9.0-windows\test app.dll
+C:\Users\oliver.skoldberg\source\repos\test app\bin\Debug\net9.0-windows\test app.pdb
+C:\Users\oliver.skoldberg\source\repos\test app\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\Users\oliver.skoldberg\source\repos\test app\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\oliver.skoldberg\source\repos\test app\obj\Debug\net9.0-windows\test app_MarkupCompile.cache
+C:\Users\oliver.skoldberg\source\repos\test app\obj\Debug\net9.0-windows\test app_MarkupCompile.lref
+C:\Users\oliver.skoldberg\source\repos\test app\obj\Debug\net9.0-windows\MainWindow.baml
+C:\Users\oliver.skoldberg\source\repos\test app\obj\Debug\net9.0-windows\test app.g.resources
+C:\Users\oliver.skoldberg\source\repos\test app\obj\Debug\net9.0-windows\test app.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oliver.skoldberg\source\repos\test app\obj\Debug\net9.0-windows\test app.AssemblyInfoInputs.cache
+C:\Users\oliver.skoldberg\source\repos\test app\obj\Debug\net9.0-windows\test app.AssemblyInfo.cs
+C:\Users\oliver.skoldberg\source\repos\test app\obj\Debug\net9.0-windows\test app.csproj.CoreCompileInputs.cache
+C:\Users\oliver.skoldberg\source\repos\test app\obj\Debug\net9.0-windows\test app.dll
+C:\Users\oliver.skoldberg\source\repos\test app\obj\Debug\net9.0-windows\refint\test app.dll
+C:\Users\oliver.skoldberg\source\repos\test app\obj\Debug\net9.0-windows\test app.pdb
+C:\Users\oliver.skoldberg\source\repos\test app\obj\Debug\net9.0-windows\test app.genruntimeconfig.cache
+C:\Users\oliver.skoldberg\source\repos\test app\obj\Debug\net9.0-windows\ref\test app.dll
